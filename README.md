@@ -4,7 +4,7 @@
 
 完整来信通常会比较 **2–4 条工作内容不同的路径**，把日常、门槛、收入和生活上的取舍放在一起。
 
-你会收到一封可以离线保存、随时重读的 HTML 信件。有了新经历，也可以带着上一封信回来，看看哪些判断需要更新。
+你会收到同一封信的两个版本，都可以离线保存。**HTML 版**方便在手机上阅读，点目录就能跳到想看的章节。**PDF 版**按 A4 排版，适合打印、批注和存档。有了新经历，也可以带着上一封信回来，看看哪些判断需要更新。
 
 [下载安装包](https://github.com/HannahWEI2991/career-letter/raw/refs/heads/main/career-letter.zip) · [查看安装步骤](#安装到-codex)
 
@@ -36,10 +36,10 @@
 
 在已安装「职业来信」的 AI 助手里，试着这样开口。
 
-> $career-letter 我最近在考虑要不要换个方向。想先跟你聊聊上周那件让我特别有成就感的事。
+> $career-letter 我最近在考虑要不要换个工作方向，请帮我做一次职业复盘。
 
 ## 安装到 Codex
 
 1. 下载 [career-letter.zip](./career-letter.zip) 并解压，找到直接包含 `SKILL.md` 的 `career-letter` 文件夹。
 2. 把整个文件夹放进 `~/.codex/skills/`。安装后，入口文件应位于 `~/.codex/skills/career-letter/SKILL.md`。
-3. 确保本机有 Python 3 用于生成 HTML 信件。重启 Codex，打开新对话。
+3. 确保本机有 Python 3。导出 PDF 还需要本机有新版 Chrome、Edge 或 Chromium 浏览器和中文字体。重启 Codex，打开新对话。
